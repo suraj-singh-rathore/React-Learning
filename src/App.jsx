@@ -1,17 +1,23 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
-import './App.css'
+import Login,{Profile,Setting, UserKey} from './Usercomponent';
 
 function App() {
-  const [count, setCount] = useState(0)
-
-  return (
-    <>
-      <h1>Hello, suraj Singh</h1>
-      <h2>Let's learn React 19</h2>
-    </>
+  return(
+    <div>
+      <h1>First Component</h1>
+      <Color/>
+      <Login/>
+      <Profile/>
+      <Setting/>
+      <h1>{UserKey}</h1>
+    </div>
   )
 }
 
-export default App
+
+function Color(){
+  return(
+    <h1>red</h1>
+  )
+}
+
+export default App;
